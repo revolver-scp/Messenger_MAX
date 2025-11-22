@@ -1,0 +1,98 @@
+* {
+  font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+}
+
+.chat-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  background: #f6f6f6;
+  min-height: 100vh;
+}
+
+.chat-card {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+  animation: fadeIn 0.4s ease;
+}
+
+.input-name {
+  margin-bottom: 14px;
+}
+
+.messages-box {
+  height: 300px;
+  overflow-y: auto;
+  margin-bottom: 14px;
+  padding-right: 6px;
+}
+
+.msg-item {
+  background: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+  transition: transform 0.15s, background 0.2s;
+  animation: msgPop 0.25s ease;
+}
+
+.msg-item:hover {
+  transform: scale(1.02);
+  background: #fafafa;
+}
+
+.msg-author {
+  font-weight: 700;
+  color: #d4380d;
+}
+
+.msg-body {
+  margin: 4px 0;
+}
+
+.msg-time {
+  font-size: 11px;
+  color: gray;
+  text-align: right;
+}
+
+.send-row {
+  display: flex;
+  gap: 10px;
+}
+
+.msg-input {
+  flex: 1;
+}
+
+.send-btn {
+  transition: transform 0.15s;
+}
+
+.send-btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes msgPop {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
